@@ -1,37 +1,13 @@
 {
   "scanStatus": "success",
-  "scannedAt": "2026-11-28T18:33:37.212292Z",
+  "scannedAt": "2026-11-28T19:31:08.305543Z",
   "snapshot": {
-    "price": 59373.6,
-    "priceChange24h": -0.7848334491079754,
-    "asOf": "2026-11-28T18:33:37.584554Z",
+    "price": 59249.14,
+    "priceChange24h": -0.9771069118481224,
+    "asOf": "2026-11-28T19:31:08.698421Z",
     "source": "Coinbase",
     "dataStatus": "live",
     "candles": [
-      {
-        "time": "2026-11-27T20:15:00Z",
-        "open": 59706.75,
-        "high": 59737.84,
-        "low": 59658.83,
-        "close": 59728.33,
-        "volume": 53.80125898
-      },
-      {
-        "time": "2026-11-27T20:30:00Z",
-        "open": 59728.32,
-        "high": 59776.1,
-        "low": 59650.0,
-        "close": 59758.6,
-        "volume": 67.28681145
-      },
-      {
-        "time": "2026-11-27T20:45:00Z",
-        "open": 59758.6,
-        "high": 59786.21,
-        "low": 59693.61,
-        "close": 59729.37,
-        "volume": 106.86110532
-      },
       {
         "time": "2026-11-27T21:00:00Z",
         "open": 59729.37,
@@ -723,50 +699,74 @@
       {
         "time": "2026-11-28T18:30:00Z",
         "open": 59345.76,
-        "high": 59375.73,
+        "high": 59451.39,
         "low": 59339.82,
-        "close": 59371.07,
-        "volume": 5.00902399
+        "close": 59415.81,
+        "volume": 23.31754141
+      },
+      {
+        "time": "2026-11-28T18:45:00Z",
+        "open": 59415.81,
+        "high": 59461.85,
+        "low": 59408.51,
+        "close": 59428.31,
+        "volume": 23.62849894
+      },
+      {
+        "time": "2026-11-28T19:00:00Z",
+        "open": 59428.31,
+        "high": 59454.49,
+        "low": 59171.33,
+        "close": 59255.83,
+        "volume": 57.24923034
+      },
+      {
+        "time": "2026-11-28T19:15:00Z",
+        "open": 59255.83,
+        "high": 59309.07,
+        "low": 59204.14,
+        "close": 59286.14,
+        "volume": 13.80300337
       }
     ],
     "indicators": {
-      "rsi": 53.59723732173695,
-      "ema9": 59384.49942031572,
-      "ema21": 59362.1621976002,
-      "ema50": 59417.84070523714,
+      "rsi": 39.933164149852736,
+      "ema9": 59354.42955918345,
+      "ema21": 59354.481879747356,
+      "ema50": 59406.676821883884,
       "macd": {
-        "line": 16.32010553760483,
-        "signal": 11.807414739087278,
-        "histogram": 4.5126907985175535,
-        "direction": "bullish"
+        "line": 1.8551236674393294,
+        "signal": 11.116893268673206,
+        "histogram": -9.261769601233876,
+        "direction": "bearish"
       },
-      "volumeRatio": 0.07395691034389928,
-      "momentumPct": 0.04264837117260445,
-      "trend": "neutral"
+      "volumeRatio": 0.22071642222668725,
+      "momentumPct": 0.05115108504933907,
+      "trend": "bearish"
     },
-    "signal": "WAIT",
+    "signal": "BUY_DOWN",
     "confidence": null,
-    "signalStrength": 3,
+    "signalStrength": 5,
     "reasons": [
-      "EMA alignment is mixed",
+      "EMA 9 < EMA 21 < EMA 50 (bearish alignment)",
       "BTC close is below EMA 9",
-      "RSI supports positive momentum",
-      "MACD histogram is positive",
+      "RSI supports negative momentum",
+      "MACD histogram is negative",
       "Last completed 15-minute candle momentum is positive",
       "Volume does not provide strong confirmation"
     ],
     "kalshi": {
       "status": "live",
-      "ticker": "KXBTC15M-26NOV281345-45",
+      "ticker": "KXBTC15M-26NOV281445-45",
       "title": "BTC price up in next 15 mins?",
-      "yesBidCents": 61.0,
-      "yesAskCents": 62.0,
-      "noBidCents": 38.0,
-      "noAskCents": 39.0,
-      "yesDepth": 4640920.98,
-      "noDepth": 4161301.07,
+      "yesBidCents": 39.0,
+      "yesAskCents": 40.0,
+      "noBidCents": 60.0,
+      "noAskCents": 61.0,
+      "yesDepth": 5998459.06,
+      "noDepth": 6015008.05,
       "spreadCents": 1.0,
-      "closeTime": "2026-11-28T18:45:00Z",
+      "closeTime": "2026-11-28T19:45:00Z",
       "error": null
     },
     "tradingMode": "PAPER_ONLY",
