@@ -1,37 +1,13 @@
 {
   "scanStatus": "success",
-  "scannedAt": "2026-11-29T10:06:37.516143Z",
+  "scannedAt": "2026-11-29T10:56:26.847139Z",
   "snapshot": {
-    "price": 58510.76,
-    "priceChange24h": -1.1534203665232894,
-    "asOf": "2026-11-29T10:06:37.830742Z",
+    "price": 58378.51,
+    "priceChange24h": -1.3768401299399209,
+    "asOf": "2026-11-29T10:56:27.419702Z",
     "source": "Coinbase",
     "dataStatus": "live",
     "candles": [
-      {
-        "time": "2026-11-28T11:45:00Z",
-        "open": 59114.47,
-        "high": 59194.0,
-        "low": 59114.47,
-        "close": 59176.49,
-        "volume": 10.9934866
-      },
-      {
-        "time": "2026-11-28T12:00:00Z",
-        "open": 59176.49,
-        "high": 59367.05,
-        "low": 59174.49,
-        "close": 59241.15,
-        "volume": 34.23814999
-      },
-      {
-        "time": "2026-11-28T12:15:00Z",
-        "open": 59241.16,
-        "high": 59309.76,
-        "low": 59188.14,
-        "close": 59216.81,
-        "volume": 15.57829119
-      },
       {
         "time": "2026-11-28T12:30:00Z",
         "open": 59216.81,
@@ -723,50 +699,74 @@
       {
         "time": "2026-11-29T10:00:00Z",
         "open": 58583.15,
-        "high": 58597.49,
-        "low": 58510.56,
-        "close": 58556.25,
-        "volume": 5.34757272
+        "high": 58597.62,
+        "low": 58449.52,
+        "close": 58563.66,
+        "volume": 31.30141065
+      },
+      {
+        "time": "2026-11-29T10:15:00Z",
+        "open": 58563.67,
+        "high": 58579.88,
+        "low": 58179.11,
+        "close": 58387.25,
+        "volume": 94.35019458
+      },
+      {
+        "time": "2026-11-29T10:30:00Z",
+        "open": 58387.26,
+        "high": 58414.4,
+        "low": 58285.78,
+        "close": 58330.07,
+        "volume": 60.77402146
+      },
+      {
+        "time": "2026-11-29T10:45:00Z",
+        "open": 58330.08,
+        "high": 58381.66,
+        "low": 58282.46,
+        "close": 58359.46,
+        "volume": 22.94519179
       }
     ],
     "indicators": {
-      "rsi": 15.216487078268457,
-      "ema9": 58746.157202096925,
-      "ema21": 58975.58973768968,
-      "ema50": 59143.28634642045,
+      "rsi": 8.574109495109923,
+      "ema9": 58557.0624714369,
+      "ema21": 58822.51848537511,
+      "ema50": 59051.14330494074,
       "macd": {
-        "line": -200.399771213466,
-        "signal": -122.4847411304822,
-        "histogram": -77.9150300829838,
+        "line": -246.69940591619525,
+        "signal": -178.09280174729898,
+        "histogram": -68.60660416889627,
         "direction": "bearish"
       },
-      "volumeRatio": 0.11654119719603674,
-      "momentumPct": -0.0459176401405581,
-      "trend": "bearish"
+      "volumeRatio": 0.4855213637402615,
+      "momentumPct": 0.05038567586153064,
+      "trend": "neutral"
     },
-    "signal": "BUY_DOWN",
+    "signal": "WAIT",
     "confidence": null,
-    "signalStrength": 5,
+    "signalStrength": 4,
     "reasons": [
       "EMA 9 < EMA 21 < EMA 50 (bearish alignment)",
       "BTC close is below EMA 9",
       "RSI is depressed; downside may be extended",
       "MACD histogram is negative",
-      "Last completed 15-minute candle momentum is negative",
+      "Last completed 15-minute candle momentum is positive",
       "Volume does not provide strong confirmation"
     ],
     "kalshi": {
       "status": "live",
-      "ticker": "KXBTC15M-26NOV290515-15",
+      "ticker": "KXBTC15M-26NOV290600-00",
       "title": "BTC price up in next 15 mins?",
-      "yesBidCents": 34.0,
-      "yesAskCents": 35.0,
-      "noBidCents": 65.0,
-      "noAskCents": 66.0,
-      "yesDepth": 3961009.8,
-      "noDepth": 3940613.27,
-      "spreadCents": 1.0,
-      "closeTime": "2026-11-29T10:15:00Z",
+      "yesBidCents": 97.7,
+      "yesAskCents": 97.8,
+      "noBidCents": 2.2,
+      "noAskCents": 2.3,
+      "yesDepth": 3336668.94,
+      "noDepth": 2339157.2,
+      "spreadCents": 0.1,
+      "closeTime": "2026-11-29T11:00:00Z",
       "error": null
     },
     "tradingMode": "PAPER_ONLY",
