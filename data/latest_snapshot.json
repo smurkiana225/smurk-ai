@@ -1,45 +1,13 @@
 {
   "scanStatus": "success",
-  "scannedAt": "2026-11-29T11:43:33.777470Z",
+  "scannedAt": "2026-11-29T12:38:13.381888Z",
   "snapshot": {
-    "price": 58969.14,
-    "priceChange24h": -0.3503925291952912,
-    "asOf": "2026-11-29T11:43:34.308941Z",
+    "price": 58675.01,
+    "priceChange24h": -0.802606942548359,
+    "asOf": "2026-11-29T12:38:13.805049Z",
     "source": "Coinbase",
     "dataStatus": "live",
     "candles": [
-      {
-        "time": "2026-11-28T13:15:00Z",
-        "open": 59174.21,
-        "high": 59177.84,
-        "low": 59077.42,
-        "close": 59165.19,
-        "volume": 20.64148747
-      },
-      {
-        "time": "2026-11-28T13:30:00Z",
-        "open": 59165.18,
-        "high": 59305.56,
-        "low": 58911.34,
-        "close": 58980.04,
-        "volume": 106.68618999
-      },
-      {
-        "time": "2026-11-28T13:45:00Z",
-        "open": 58980.04,
-        "high": 59084.12,
-        "low": 58872.5,
-        "close": 59043.91,
-        "volume": 76.49821712
-      },
-      {
-        "time": "2026-11-28T14:00:00Z",
-        "open": 59043.91,
-        "high": 59124.7,
-        "low": 59038.33,
-        "close": 59100.47,
-        "volume": 24.84441284
-      },
       {
         "time": "2026-11-28T14:15:00Z",
         "open": 59100.47,
@@ -725,23 +693,55 @@
         "open": 58748.74,
         "high": 59137.05,
         "low": 58736.48,
-        "close": 58969.5,
-        "volume": 131.59427007
+        "close": 58948.22,
+        "volume": 138.78499375
+      },
+      {
+        "time": "2026-11-29T11:45:00Z",
+        "open": 58948.21,
+        "high": 59080.5,
+        "low": 58937.26,
+        "close": 59028.52,
+        "volume": 15.1665808
+      },
+      {
+        "time": "2026-11-29T12:00:00Z",
+        "open": 59028.52,
+        "high": 59112.58,
+        "low": 58960.63,
+        "close": 58976.23,
+        "volume": 32.9221367
+      },
+      {
+        "time": "2026-11-29T12:15:00Z",
+        "open": 58976.23,
+        "high": 59002.15,
+        "low": 58715.34,
+        "close": 58832.14,
+        "volume": 50.79835228
+      },
+      {
+        "time": "2026-11-29T12:30:00Z",
+        "open": 58832.15,
+        "high": 58848.14,
+        "low": 58648.79,
+        "close": 58696.02,
+        "volume": 23.26950393
       }
     ],
     "indicators": {
-      "rsi": 41.77011336153053,
-      "ema9": 58688.70900935035,
-      "ema21": 58821.436876569394,
-      "ema50": 59021.37793172317,
+      "rsi": 49.503188788260346,
+      "ema9": 58782.9762406292,
+      "ema21": 58835.3716637612,
+      "ema50": 58999.12576676515,
       "macd": {
-        "line": -160.40280676838302,
-        "signal": -182.9805820260165,
-        "histogram": 22.577775257633476,
+        "line": -89.25469264898857,
+        "signal": -132.26128642902495,
+        "histogram": 43.00659378003638,
         "direction": "bullish"
       },
-      "volumeRatio": 2.8657471658162232,
-      "momentumPct": 0.3757526755888474,
+      "volumeRatio": 0.43172214685025256,
+      "momentumPct": -0.23137013204007628,
       "trend": "neutral"
     },
     "signal": "WAIT",
@@ -749,24 +749,23 @@
     "signalStrength": 4,
     "reasons": [
       "EMA 9 < EMA 21 < EMA 50 (bearish alignment)",
-      "BTC close is above EMA 9",
-      "RSI supports negative momentum",
+      "BTC close is below EMA 9",
       "MACD histogram is positive",
-      "Last completed 15-minute candle momentum is positive",
-      "Above-average volume accompanies positive momentum"
+      "Last completed 15-minute candle momentum is negative",
+      "Volume does not provide strong confirmation"
     ],
     "kalshi": {
       "status": "live",
-      "ticker": "KXBTC15M-26NOV290645-45",
+      "ticker": "KXBTC15M-26NOV290745-45",
       "title": "BTC price up in next 15 mins?",
-      "yesBidCents": 99.9,
-      "yesAskCents": 100.0,
-      "noBidCents": 0.0,
-      "noAskCents": 0.1,
-      "yesDepth": 2423060.82,
-      "noDepth": 0.0,
+      "yesBidCents": 1.8,
+      "yesAskCents": 1.9,
+      "noBidCents": 98.1,
+      "noAskCents": 98.2,
+      "yesDepth": 2948827.5,
+      "noDepth": 4469378.09,
       "spreadCents": 0.1,
-      "closeTime": "2026-11-29T11:45:00Z",
+      "closeTime": "2026-11-29T12:45:00Z",
       "error": null
     },
     "tradingMode": "PAPER_ONLY",
