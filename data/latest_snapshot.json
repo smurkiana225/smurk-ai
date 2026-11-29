@@ -1,37 +1,13 @@
 {
   "scanStatus": "success",
-  "scannedAt": "2026-11-29T13:46:17.438288Z",
+  "scannedAt": "2026-11-29T14:29:57.157001Z",
   "snapshot": {
-    "price": 59487.75,
-    "priceChange24h": 0.7517117345378999,
-    "asOf": "2026-11-29T13:46:18.059802Z",
+    "price": 59614.81,
+    "priceChange24h": 0.5928950462544789,
+    "asOf": "2026-11-29T14:29:57.606866Z",
     "source": "Coinbase",
     "dataStatus": "live",
     "candles": [
-      {
-        "time": "2026-11-28T15:15:00Z",
-        "open": 59314.82,
-        "high": 59351.19,
-        "low": 59194.54,
-        "close": 59257.66,
-        "volume": 20.42676485
-      },
-      {
-        "time": "2026-11-28T15:30:00Z",
-        "open": 59257.67,
-        "high": 59274.1,
-        "low": 59161.71,
-        "close": 59258.67,
-        "volume": 28.51371815
-      },
-      {
-        "time": "2026-11-28T15:45:00Z",
-        "open": 59258.21,
-        "high": 59520.0,
-        "low": 59258.0,
-        "close": 59446.4,
-        "volume": 68.48479631
-      },
       {
         "time": "2026-11-28T16:00:00Z",
         "open": 59446.4,
@@ -725,47 +701,72 @@
         "open": 59738.56,
         "high": 60033.66,
         "low": 59468.72,
-        "close": 59525.22,
-        "volume": 146.01227662
+        "close": 59506.78,
+        "volume": 158.22169974
+      },
+      {
+        "time": "2026-11-29T13:45:00Z",
+        "open": 59507.99,
+        "high": 59654.93,
+        "low": 59320.65,
+        "close": 59618.67,
+        "volume": 106.34981218
+      },
+      {
+        "time": "2026-11-29T14:00:00Z",
+        "open": 59618.67,
+        "high": 59728.99,
+        "low": 59519.15,
+        "close": 59537.26,
+        "volume": 81.76047865
+      },
+      {
+        "time": "2026-11-29T14:15:00Z",
+        "open": 59537.26,
+        "high": 59635.43,
+        "low": 59505.95,
+        "close": 59611.0,
+        "volume": 43.48366545
       }
     ],
     "indicators": {
-      "rsi": 69.36661134653501,
-      "ema9": 59108.9056537535,
-      "ema21": 58981.612364698325,
-      "ema50": 59040.09318879073,
+      "rsi": 74.0244776836968,
+      "ema9": 59341.222798685805,
+      "ema21": 59131.34175712378,
+      "ema50": 59098.38247304374,
       "macd": {
-        "line": 60.80242954044661,
-        "signal": -53.81518470358791,
-        "histogram": 114.61761424403451,
+        "line": 150.18582679294195,
+        "signal": 35.53354587395136,
+        "histogram": 114.65228091899058,
         "direction": "bullish"
       },
-      "volumeRatio": 2.006851410364246,
-      "momentumPct": -0.3571227696147927,
-      "trend": "neutral"
+      "volumeRatio": 0.5156807721455002,
+      "momentumPct": 0.12385521268529764,
+      "trend": "bullish"
     },
-    "signal": "WAIT",
+    "signal": "BUY_UP",
     "confidence": null,
-    "signalStrength": 2,
+    "signalStrength": 5,
     "reasons": [
-      "EMA alignment is mixed",
+      "EMA 9 > EMA 21 > EMA 50 (bullish alignment)",
       "BTC close is above EMA 9",
+      "RSI is elevated; avoid chasing strength",
       "MACD histogram is positive",
-      "Last completed 15-minute candle momentum is negative",
-      "Above-average volume accompanies negative momentum"
+      "Last completed 15-minute candle momentum is positive",
+      "Volume does not provide strong confirmation"
     ],
     "kalshi": {
       "status": "live",
-      "ticker": "KXBTC15M-26NOV290900-00",
+      "ticker": "KXBTC15M-26NOV290930-30",
       "title": "BTC price up in next 15 mins?",
-      "yesBidCents": 42.0,
-      "yesAskCents": 43.0,
-      "noBidCents": 57.0,
-      "noAskCents": 58.0,
-      "yesDepth": 6085410.760000001,
-      "noDepth": 5750252.55,
-      "spreadCents": 1.0,
-      "closeTime": "2026-11-29T14:00:00Z",
+      "yesBidCents": 99.9,
+      "yesAskCents": 100.0,
+      "noBidCents": 0.0,
+      "noAskCents": 0.1,
+      "yesDepth": 20927.83,
+      "noDepth": 0.0,
+      "spreadCents": 0.1,
+      "closeTime": "2026-11-29T14:30:00Z",
       "error": null
     },
     "tradingMode": "PAPER_ONLY",
