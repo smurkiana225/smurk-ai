@@ -1,37 +1,13 @@
 {
   "scanStatus": "success",
-  "scannedAt": "2026-11-30T22:50:57.713263Z",
+  "scannedAt": "2026-11-30T23:45:22.024603Z",
   "snapshot": {
-    "price": 58975.34,
-    "priceChange24h": -0.5831969292648785,
-    "asOf": "2026-11-30T22:50:58.097007Z",
+    "price": 59668.99,
+    "priceChange24h": -0.44652167573013735,
+    "asOf": "2026-11-30T23:45:22.375419Z",
     "source": "Coinbase",
     "dataStatus": "live",
     "candles": [
-      {
-        "time": "2026-11-30T00:30:00Z",
-        "open": 59949.9,
-        "high": 60052.46,
-        "low": 59867.48,
-        "close": 59985.92,
-        "volume": 101.70417182
-      },
-      {
-        "time": "2026-11-30T00:45:00Z",
-        "open": 59985.93,
-        "high": 60170.14,
-        "low": 59926.06,
-        "close": 60120.98,
-        "volume": 92.22126376
-      },
-      {
-        "time": "2026-11-30T01:00:00Z",
-        "open": 60119.77,
-        "high": 60190.86,
-        "low": 59937.71,
-        "close": 60185.8,
-        "volume": 147.49270941
-      },
       {
         "time": "2026-11-30T01:15:00Z",
         "open": 60185.8,
@@ -723,50 +699,76 @@
       {
         "time": "2026-11-30T22:45:00Z",
         "open": 58898.75,
-        "high": 58903.84,
+        "high": 59287.18,
         "low": 58868.0,
-        "close": 58872.3,
-        "volume": 2.44084246
+        "close": 59245.53,
+        "volume": 132.93434097
+      },
+      {
+        "time": "2026-11-30T23:00:00Z",
+        "open": 59245.53,
+        "high": 59600.0,
+        "low": 59146.02,
+        "close": 59574.56,
+        "volume": 309.64511893
+      },
+      {
+        "time": "2026-11-30T23:15:00Z",
+        "open": 59574.51,
+        "high": 59752.16,
+        "low": 59439.85,
+        "close": 59521.62,
+        "volume": 205.80280425
+      },
+      {
+        "time": "2026-11-30T23:30:00Z",
+        "open": 59521.63,
+        "high": 59717.68,
+        "low": 59441.32,
+        "close": 59677.99,
+        "volume": 195.83086
       }
     ],
     "indicators": {
-      "rsi": 69.04846409557868,
-      "ema9": 58747.32726007214,
-      "ema21": 58645.08688362939,
-      "ema50": 58834.23077921308,
+      "rsi": 82.59604082318069,
+      "ema9": 59201.45118916691,
+      "ema21": 58906.75735872796,
+      "ema50": 58934.325316224356,
       "macd": {
-        "line": 29.560784445020545,
-        "signal": -78.57773467298067,
-        "histogram": 108.13851911800121,
+        "line": 207.23945897952945,
+        "signal": 45.81859175152376,
+        "histogram": 161.42086722800568,
         "direction": "bullish"
       },
-      "volumeRatio": 0.011303819733981925,
-      "momentumPct": -0.04492454510077737,
+      "volumeRatio": 0.8546510597643279,
+      "momentumPct": 0.26271126357111374,
       "trend": "neutral"
     },
     "signal": "WAIT",
     "confidence": null,
-    "signalStrength": 2,
+    "signalStrength": 3,
     "reasons": [
       "EMA alignment is mixed",
       "BTC close is above EMA 9",
+      "RSI is elevated; avoid chasing strength",
       "MACD histogram is positive",
-      "Last completed 15-minute candle momentum is negative",
-      "Volume does not provide strong confirmation"
+      "Last completed 15-minute candle momentum is positive",
+      "Volume does not provide strong confirmation",
+      "No verified live Kalshi market is available; no entry"
     ],
     "kalshi": {
-      "status": "live",
-      "ticker": "KXBTC15M-26NOV301800-00",
-      "title": "BTC price up in next 15 mins?",
-      "yesBidCents": 72.0,
-      "yesAskCents": 73.0,
-      "noBidCents": 27.0,
-      "noAskCents": 28.0,
-      "yesDepth": 4306719.7299999995,
-      "noDepth": 3939848.13,
-      "spreadCents": 1.0,
-      "closeTime": "2026-11-30T23:00:00Z",
-      "error": null
+      "status": "no_market",
+      "ticker": null,
+      "title": null,
+      "yesBidCents": null,
+      "yesAskCents": null,
+      "noBidCents": null,
+      "noAskCents": null,
+      "yesDepth": null,
+      "noDepth": null,
+      "spreadCents": null,
+      "closeTime": null,
+      "error": "No currently open KXBTC15M contract was returned by Kalshi's public market/event endpoints."
     },
     "tradingMode": "PAPER_ONLY",
     "liveTradingEnabled": false,
