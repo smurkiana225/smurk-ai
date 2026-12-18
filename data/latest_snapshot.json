@@ -1,117 +1,13 @@
 {
   "scanStatus": "success",
-  "scannedAt": "2026-12-17T22:45:32.547188Z",
+  "scannedAt": "2026-12-18T01:49:03.946954Z",
   "snapshot": {
-    "price": 45738.24,
-    "priceChange24h": 4.292863074664606,
-    "asOf": "2026-12-17T22:45:32.800397Z",
+    "price": 45277.3,
+    "priceChange24h": 0.6563729309802465,
+    "asOf": "2026-12-18T01:49:04.097588Z",
     "source": "Coinbase",
     "dataStatus": "live",
     "candles": [
-      {
-        "time": "2026-12-17T00:15:00Z",
-        "open": 43969.82,
-        "high": 44176.23,
-        "low": 43810.55,
-        "close": 44147.88,
-        "volume": 215.87658774
-      },
-      {
-        "time": "2026-12-17T00:30:00Z",
-        "open": 44148.11,
-        "high": 44555.3,
-        "low": 44141.16,
-        "close": 44391.0,
-        "volume": 292.20289977
-      },
-      {
-        "time": "2026-12-17T00:45:00Z",
-        "open": 44391.01,
-        "high": 44475.0,
-        "low": 44261.54,
-        "close": 44312.95,
-        "volume": 86.38179942
-      },
-      {
-        "time": "2026-12-17T01:00:00Z",
-        "open": 44312.94,
-        "high": 44800.61,
-        "low": 44242.98,
-        "close": 44521.06,
-        "volume": 217.66516217
-      },
-      {
-        "time": "2026-12-17T01:15:00Z",
-        "open": 44521.05,
-        "high": 44676.86,
-        "low": 44458.02,
-        "close": 44616.6,
-        "volume": 173.35046188
-      },
-      {
-        "time": "2026-12-17T01:30:00Z",
-        "open": 44616.6,
-        "high": 45332.43,
-        "low": 44601.65,
-        "close": 45185.11,
-        "volume": 330.76104
-      },
-      {
-        "time": "2026-12-17T01:45:00Z",
-        "open": 45185.11,
-        "high": 45198.16,
-        "low": 44834.66,
-        "close": 44982.86,
-        "volume": 165.87544887
-      },
-      {
-        "time": "2026-12-17T02:00:00Z",
-        "open": 44982.05,
-        "high": 44998.56,
-        "low": 44801.73,
-        "close": 44825.74,
-        "volume": 139.45503352
-      },
-      {
-        "time": "2026-12-17T02:15:00Z",
-        "open": 44824.91,
-        "high": 44873.16,
-        "low": 44717.95,
-        "close": 44741.0,
-        "volume": 119.73924243
-      },
-      {
-        "time": "2026-12-17T02:30:00Z",
-        "open": 44741.0,
-        "high": 44944.09,
-        "low": 44684.52,
-        "close": 44862.76,
-        "volume": 73.31494191
-      },
-      {
-        "time": "2026-12-17T02:45:00Z",
-        "open": 44861.86,
-        "high": 44861.87,
-        "low": 44652.56,
-        "close": 44708.57,
-        "volume": 69.99921111
-      },
-      {
-        "time": "2026-12-17T03:00:00Z",
-        "open": 44708.57,
-        "high": 44964.58,
-        "low": 44693.24,
-        "close": 44859.65,
-        "volume": 106.84656132
-      },
-      {
-        "time": "2026-12-17T03:15:00Z",
-        "open": 44859.65,
-        "high": 44862.32,
-        "low": 44741.68,
-        "close": 44794.48,
-        "volume": 85.04358454
-      },
       {
         "time": "2026-12-17T03:30:00Z",
         "open": 44794.48,
@@ -725,48 +621,152 @@
         "open": 45558.2,
         "high": 45769.8,
         "low": 45501.53,
-        "close": 45744.5,
-        "volume": 152.73389708
+        "close": 45725.54,
+        "volume": 174.42839761
+      },
+      {
+        "time": "2026-12-17T22:45:00Z",
+        "open": 45725.65,
+        "high": 45780.59,
+        "low": 45648.4,
+        "close": 45668.5,
+        "volume": 111.33289724
+      },
+      {
+        "time": "2026-12-17T23:00:00Z",
+        "open": 45668.5,
+        "high": 45676.9,
+        "low": 45382.35,
+        "close": 45396.09,
+        "volume": 208.05678476
+      },
+      {
+        "time": "2026-12-17T23:15:00Z",
+        "open": 45396.09,
+        "high": 45410.68,
+        "low": 45154.86,
+        "close": 45169.09,
+        "volume": 185.59117153
+      },
+      {
+        "time": "2026-12-17T23:30:00Z",
+        "open": 45169.09,
+        "high": 45169.09,
+        "low": 44453.11,
+        "close": 44761.0,
+        "volume": 531.44145473
+      },
+      {
+        "time": "2026-12-17T23:45:00Z",
+        "open": 44761.24,
+        "high": 44851.75,
+        "low": 44591.9,
+        "close": 44770.85,
+        "volume": 214.22281203
+      },
+      {
+        "time": "2026-12-18T00:00:00Z",
+        "open": 44770.85,
+        "high": 45274.86,
+        "low": 44750.19,
+        "close": 45240.86,
+        "volume": 213.60944558
+      },
+      {
+        "time": "2026-12-18T00:15:00Z",
+        "open": 45240.87,
+        "high": 45383.1,
+        "low": 45065.75,
+        "close": 45281.03,
+        "volume": 282.55860307
+      },
+      {
+        "time": "2026-12-18T00:30:00Z",
+        "open": 45280.81,
+        "high": 45379.33,
+        "low": 45114.4,
+        "close": 45123.27,
+        "volume": 177.35309733
+      },
+      {
+        "time": "2026-12-18T00:45:00Z",
+        "open": 45123.26,
+        "high": 45198.78,
+        "low": 45053.03,
+        "close": 45196.76,
+        "volume": 191.33894966
+      },
+      {
+        "time": "2026-12-18T01:00:00Z",
+        "open": 45196.77,
+        "high": 45322.02,
+        "low": 45090.4,
+        "close": 45169.79,
+        "volume": 78.49311266
+      },
+      {
+        "time": "2026-12-18T01:15:00Z",
+        "open": 45169.8,
+        "high": 45385.06,
+        "low": 45168.84,
+        "close": 45301.22,
+        "volume": 91.6415227
+      },
+      {
+        "time": "2026-12-18T01:30:00Z",
+        "open": 45301.49,
+        "high": 45456.34,
+        "low": 45251.54,
+        "close": 45295.65,
+        "volume": 144.16629373
+      },
+      {
+        "time": "2026-12-18T01:45:00Z",
+        "open": 45295.65,
+        "high": 45338.13,
+        "low": 45263.05,
+        "close": 45263.05,
+        "volume": 24.95168714
       }
     ],
     "indicators": {
-      "rsi": 36.74578229561424,
-      "ema9": 45826.73034506939,
-      "ema21": 45865.68883516572,
-      "ema50": 45686.863226136724,
+      "rsi": 42.88160622633994,
+      "ema9": 45255.65098128143,
+      "ema21": 45396.68292602709,
+      "ema50": 45500.22655845705,
       "macd": {
-        "line": 4.135450033441884,
-        "signal": 63.520654555307935,
-        "histogram": -59.38520452186605,
-        "direction": "bearish"
+        "line": -154.18225118963892,
+        "signal": -157.95339582731327,
+        "histogram": 3.771144637674354,
+        "direction": "bullish"
       },
-      "volumeRatio": 0.8520724628709878,
-      "momentumPct": 0.40712025851303846,
+      "volumeRatio": 0.13773449314698294,
+      "momentumPct": -0.07197159109096907,
       "trend": "neutral"
     },
     "signal": "WAIT",
     "confidence": null,
-    "signalStrength": 3,
+    "signalStrength": 4,
     "reasons": [
-      "EMA alignment is mixed",
-      "BTC close is below EMA 9",
+      "EMA 9 < EMA 21 < EMA 50 (bearish alignment)",
+      "BTC close is above EMA 9",
       "RSI supports negative momentum",
-      "MACD histogram is negative",
-      "Last completed 15-minute candle momentum is positive",
+      "MACD histogram is positive",
+      "Last completed 15-minute candle momentum is negative",
       "Volume does not provide strong confirmation"
     ],
     "kalshi": {
       "status": "live",
-      "ticker": "KXBTC15M-26DEC171800-00",
+      "ticker": "KXBTC15M-26DEC172100-00",
       "title": "BTC price up in next 15 mins?",
-      "yesBidCents": 45.0,
-      "yesAskCents": 46.0,
-      "noBidCents": 54.0,
-      "noAskCents": 55.0,
-      "yesDepth": 7261271.9399999995,
-      "noDepth": 6840465.79,
+      "yesBidCents": 54.0,
+      "yesAskCents": 55.0,
+      "noBidCents": 45.0,
+      "noAskCents": 46.0,
+      "yesDepth": 5295218.73,
+      "noDepth": 5430929.71,
       "spreadCents": 1.0,
-      "closeTime": "2026-12-17T23:00:00Z",
+      "closeTime": "2026-12-18T02:00:00Z",
       "error": null
     },
     "tradingMode": "PAPER_ONLY",
